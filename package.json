@@ -1,0 +1,23 @@
+{
+  "name": "ideaflow-server",
+  "version": "1.0.0",
+  "description": "IdeaFlow API Server - Mock REST API using JSON Server",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "json-server",
+    "rest-api",
+    "mock-api",
+    "ideaflow"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "json-server": "^0.17.4",
+    "json-server-auth": "^2.1.0"
+  }
+}
